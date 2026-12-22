@@ -27,13 +27,28 @@ Then visit `http://localhost:8000`. No build step or package installation is req
 3. Leave the framework preset as **Other**; no build command or output directory is needed for this static site.
 4. Deploy. Vercel will provide the public URL.
 
-## Before publishing
+## Portfolio content and assets
 
-- **Resume:** No resume file was present in the supplied workspace or portfolio repository. The hero provides a working email link to request it. To add a download, place the approved PDF in `assets/` and add a direct download link in `index.html`.
-- **Employee project stack:** The linked `Employee-Management-System` repository currently documents C#, ASP.NET Core Web API, Entity Framework Core and SQL Server. The portfolio reflects that repository rather than listing the Python/SQLite stack, which is not present in the linked project.
-- **RecycleVision:** The project is associated with the SmartBridge internship. Its portfolio description is intentionally limited until project details are confirmed.
-- Add certificate verification links only after they are available.
-- The social links, email address and project links are already set in `index.html`.
+- The resume PDF is served from `assets/Geethanjali_Karnakanti_Resume.pdf`; the hero has separate view and download actions.
+- RecycleVision details summarize the public repository README: YOLO detection, EfficientNet classification, 11 NexTech14 classes mapped to waste streams, confidence/contamination rules, and a Streamlit interface. No personal project contribution or model score is claimed beyond the supplied internship association.
+- Certificate links are not displayed until verification URLs are provided.
+- Profile, email and repository links are set in `index.html`.
+
+## Publish updates to the existing GitHub repository
+
+From this folder, run:
+
+```powershell
+git status
+git add index.html style.css script.js README.md assets geethanjali-portfolio.zip
+git commit -m "Enhance portfolio design and interactions"
+git push origin main
+```
+
+The existing GitHub Pages project URL remains:
+`https://geethanjali3927.github.io/geethanjali-portfolio/`
+
+After pushing, check **Actions** in GitHub for the Pages deployment, then open the URL above. A published update can take a short time to appear; hard-refresh the page if your browser shows a cached version.
 
 ## Project files
 
@@ -42,6 +57,8 @@ index.html
 style.css
 script.js
 assets/
+  favicon.svg
+  Geethanjali_Karnakanti_Resume.pdf
   images/
     fake-news-project.png
     sales-dashboard.png
