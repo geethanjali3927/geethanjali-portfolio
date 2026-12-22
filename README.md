@@ -1,62 +1,48 @@
-# Geethanjali Karnakanti — Technical Portfolio
+# Karnakanti Geethanjali — AI/ML Portfolio
 
-A responsive, dependency-free portfolio built with HTML, CSS and JavaScript.
+A responsive, dependency-free portfolio built with semantic HTML, CSS and vanilla JavaScript.
 
 ## Run locally
 
-1. Open this folder in VS Code.
-2. Open `index.html` in a browser, or start a local server from the project folder:
+Open `index.html` in a browser, or start a local server from this folder:
 
-   ```powershell
-   py -m http.server 8000
-   ```
+```powershell
+py -m http.server 8000
+```
 
-3. Visit `http://localhost:8000`.
+Then visit `http://localhost:8000`. No build step or package installation is required.
 
-No build step or package installation is required.
+## Deploy with GitHub Pages
 
-## Publish with GitHub Pages
+1. Push this folder to the `main` branch of your GitHub repository.
+2. Open **Settings → Pages** in the repository.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose `main` and `/(root)`, then save.
+5. Open the published URL shown on the Pages settings screen.
 
-1. Create a GitHub repository for the website (for example, `geethanjali-portfolio`).
-2. In the VS Code terminal opened at this folder, run:
+## Deploy with Vercel
 
-   ```powershell
-   git init
-   git add .
-   git commit -m "Create technical portfolio"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   git push -u origin main
-   ```
+1. Push the portfolio folder to GitHub.
+2. In Vercel, choose **Add New → Project** and import the repository.
+3. Leave the framework preset as **Other**; no build command or output directory is needed for this static site.
+4. Deploy. Vercel will provide the public URL.
 
-   Replace the remote URL with the repository you created.
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After GitHub finishes deploying, open the Pages URL shown on that settings page.
+## Before publishing
 
-For a repository named `YOUR-USERNAME.github.io`, the site is served from the root domain. Other repository names are served under `YOUR-USERNAME.github.io/YOUR-REPOSITORY/`. The site's relative asset links work in either location.
+- **Resume:** No resume file was present in the supplied workspace or portfolio repository. The hero provides a working email link to request it. To add a download, place the approved PDF in `assets/` and add a direct download link in `index.html`.
+- **Employee project stack:** The linked `Employee-Management-System` repository currently documents C#, ASP.NET Core Web API, Entity Framework Core and SQL Server. The portfolio reflects that repository rather than listing the Python/SQLite stack, which is not present in the linked project.
+- **RecycleVision:** The project is associated with the SmartBridge internship. Its portfolio description is intentionally limited until project details are confirmed.
+- Add certificate verification links only after they are available.
+- The social links, email address and project links are already set in `index.html`.
 
-## Personalize before publishing
-
-- Update the contact links in `index.html` if your email address or LinkedIn profile changes.
-- CGPA: 9.25.
-- Add verified certificate links and certificate images when available.
-- Add confirmed internship dates and responsibilities; none are asserted in the current version.
-- The Employee Management System project card uses the C#/.NET 8, ASP.NET Core and SQL Server details from its linked public repository. Update the repository and portfolio together if those details change.
-- The hero's **Download resume** button is disabled until a real resume is available. Set `RESUME_URL` near the top of `script.js` to the URL or relative path of your actual resume; the button will then become a download link. Leave it as an empty string until then.
-- Project screenshots are included only where available in the linked repositories. Add confirmed images in `assets/images/`, then update the corresponding screenshot disclosure in `index.html`.
-- Edit section text and skills directly in `index.html`; adjust colors, layout and breakpoints in `style.css`.
-
-## Project structure
+## Project files
 
 ```text
-technical-portfolio/
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── assets/
-    └── images/
-        ├── fake-news-project.png
-        └── sales-dashboard.png
+index.html
+style.css
+script.js
+assets/
+  images/
+    fake-news-project.png
+    sales-dashboard.png
 ```

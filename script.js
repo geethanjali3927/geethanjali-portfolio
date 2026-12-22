@@ -1,17 +1,5 @@
 document.documentElement.classList.add("js");
 
-const RESUME_URL = "";
-const resumeButton = document.querySelector("[data-resume-download]");
-
-if (resumeButton && RESUME_URL.trim()) {
-  const resumeLink = document.createElement("a");
-  resumeLink.className = "button button--primary";
-  resumeLink.href = RESUME_URL.trim();
-  resumeLink.download = "";
-  resumeLink.append(...resumeButton.childNodes);
-  resumeButton.replaceWith(resumeLink);
-}
-
 const menuButton = document.querySelector(".nav__toggle");
 const navigation = document.querySelector("#primary-navigation");
 const navigationLinks = navigation ? navigation.querySelectorAll("a") : [];
